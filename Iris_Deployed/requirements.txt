@@ -1,0 +1,5 @@
+setuptools
+streamlit
+plotly
+matplotlib
+xgboost
